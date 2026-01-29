@@ -1,0 +1,1306 @@
+/* ================= GOOGLE FONT ================= */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+html,
+body {
+    width: 100%;
+    overflow-x: hidden;
+    line-height: 1.6;
+    color: #333;
+    background: #f7f9fc;
+}
+
+/* ================= TOP BAR ================= */
+.top-bar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 38px;
+  background: #3b82f6;
+  color: #fff;
+  z-index: 2000;
+}
+
+.top-bar-container {
+  max-width: 1200px;
+  height: 100%;
+  margin: auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.top-icons {
+  display: flex;
+  gap: 15px;
+}
+
+.top-icons a {
+  color: #fff;
+  font-size: 14px;
+}
+
+/* ================= NAVBAR ================= */
+/* Top Header */
+.top-header {
+  background: #1285db;
+  color: white;
+  padding: 6px 160px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.contact-info span {
+  margin-left: 70px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 4px;
+  padding-right: 42px;
+  align-items: center;
+}
+
+.social-icons a {
+  display: block;
+  line-height: 0;
+}
+
+.social-icons img {
+  margin-right: 10px;
+  height: 14px;
+  width: auto;
+  display: block;
+  filter: brightness(0) invert(1);
+  transition: opacity 0.3s;
+}
+
+.social-icons a:hover  {
+  opacity: 0.8;
+}
+
+/* ================= MAIN NAVIGATION ================= */
+.main-nav {
+  background: white;
+  padding: 20px 200px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  height: 80px;
+  font-size: 14px;
+  position: fixed;
+  top: 30px;
+  left: 0;
+  width: 100%;
+  z-index: 999;
+}
+
+.logo {
+  display: flex;
+  padding: 20px 10px;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo img {
+  width: 150px;
+  height: 150px;
+  margin-top: 5px;
+}
+
+.nav-menu {
+  display: flex;
+  list-style: none;
+  gap: 28px;
+  align-items: center;
+  
+}
+
+.nav-item a {
+  text-decoration: none;
+  color: #333;
+  font-size: 16px;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.nav-item a:hover,
+.nav-item a.active {
+  color: #1285db;
+}
+.nav-item a:hover {
+  color: #1285db;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.search-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  transition: transform 0.2s;
+}
+
+.search-btn img {
+  width: 24px;
+  height: 24px;
+  filter: brightness(0) invert(0.5);
+  transition: filter 0.3s;
+}
+
+.search-btn:hover img {
+  filter: brightness(0) invert(0.3);
+  transform: scale(1.1);
+}
+
+.search-btn:focus {
+  outline: none;
+}
+
+.contact-btn {
+  background: #b8e223;
+  color: black;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 14px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.contact-btn:hover {
+  background: #b8e223;
+  transform: translateY(-2px);
+}
+
+/* ============ MOBILE MENU ============ */
+.nav-toggle {
+    display: none;
+    cursor: pointer;
+    font-size: 1.5rem;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+    align-items: center;
+}
+
+/* ================= HERO ================= */
+.hero {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-left: 10%;
+    height: 100vh;          /* FULL SCREEN */
+    width: 100%;
+    overflow: hidden;
+}
+
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('https://www.tdhealthstore.com/cdn/shop/files/tdhealth-hero.jpg?v=1749214841&width=3000') no-repeat center center;
+    background-size: cover;
+    filter: brightness(0.4);
+    z-index: 0;
+}
+
+.hero::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(70, 130, 180, 0.3);
+    z-index: 0;
+}
+
+.hero-overlay {
+    position: relative;
+    z-index: 2;
+    color: #fff;
+}
+
+.breadcrumb {
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+}
+
+.breadcrumb .active {
+    color: #a3cc39;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: 600;
+}
+
+/* ================= MAIN CONTAINER ================= */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+/* ================= INTRO ================= */
+.intro {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.intro h2 {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+}
+
+.intro p {
+    color: #666;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* ================= HABITS GRID ================= */
+.habits-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 40px;
+    margin-bottom: 80px;
+}
+
+.habits-text h2 {
+    font-size: 2rem;
+    margin-bottom: 25px;
+}
+
+.habits-text ol {
+    list-style: none;
+}
+
+.habits-text li {
+    margin-bottom: 20px;
+}
+
+.habits-text strong {
+    font-size: 1.1rem;
+    display: block;
+}
+
+.habits-text p {
+    font-size: 0.95rem;
+    color: #555;
+}
+
+.habits-images img {
+    width: 100%;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    object-fit: cover;
+    height: 250px;
+}
+
+/* ================= WELLNESS GRID ================= */
+.wellness-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: start;
+}
+
+.wellness-image img {
+    width: 100%;
+    border-radius: 4px;
+}
+
+.wellness-text h2 {
+    font-size: 2rem;
+    margin-bottom: 25px;
+}
+
+.wellness-text ul {
+    list-style: none;
+}
+
+.wellness-text li {
+    padding: 8px 0;
+    font-size: 1rem;
+    color: #444;
+}
+
+/* ================= BMI CALCULATOR ================= */
+.bmi-calculator {
+    margin-top: 80px;
+    padding: 40px;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.bmi-calculator h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.bmi-description {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.calculator-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: start;
+}
+
+.calculator-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.input-group label {
+    font-weight: 600;
+    color: #333;
+    font-size: 1rem;
+}
+
+.input-group input {
+    padding: 12px 16px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: #a3cc39;
+}
+
+.calculate-button {
+    padding: 14px 28px;
+    background: linear-gradient(135deg, #a3cc39 0%, #7fa82a 100%);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    margin-top: 10px;
+}
+
+.calculate-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(163, 204, 57, 0.4);
+}
+
+.calculate-button:active {
+    transform: translateY(0);
+}
+
+.calculator-result {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    min-height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.result-placeholder {
+    text-align: center;
+    color: #999;
+}
+
+.result-content {
+    text-align: center;
+    width: 100%;
+}
+
+.bmi-value {
+    font-size: 3rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.bmi-category {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+.bmi-category.underweight {
+    background: #e3f2fd;
+    color: #1976d2;
+}
+
+.bmi-category.normal {
+    background: #e8f5e9;
+    color: #388e3c;
+}
+
+.bmi-category.overweight {
+    background: #fff3e0;
+    color: #f57c00;
+}
+
+.bmi-category.obese {
+    background: #ffebee;
+    color: #d32f2f;
+}
+
+.bmi-interpretation {
+    color: #666;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* ================= FOOTER ================= */
+.foods-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: start;
+    height: 550px;
+}
+
+.foods-image img {
+    width: 91%;
+    border-radius: 4px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    margin-top: 60px;
+    object-fit: cover;
+    height: 350px;
+    margin-left: 40px;
+
+
+}
+
+.foods-text h2 {
+    font-size: 30px;
+    margin-bottom: 6px;
+    font-family: poppins;
+    font-weight: 600;
+}
+
+.foods-text ul {
+    list-style: disc;
+}
+
+.foods-text li {
+    padding: 3px 0;
+    font-size: 15px;
+    color: #444;
+    font-family: poppins;
+
+}
+
+
+/* ── FOOTER ── */
+.site-footer {
+    background: #0f172a;
+    color: #e2e8f0;
+    margin: 0;
+    width: 100%;
+    width: 20px 50px;
+    padding: 40px 5vh 30px;
+    font-family: poppins;
+
+}
+
+.footer-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 0px 180px;
+    padding-left: 60px;
+}
+
+.footer-brand {
+    flex: 1;
+    min-width: 280px;
+    margin-right: 0px;
+    margin-top: 0px;
+}
+
+.span {
+    font-size: 10px;
+    opacity: 0.85;
+    margin-bottom: 28px;
+    max-width: 340px;
+    margin-left: 120px;
+}
+
+.logo2 {
+    display: flex;
+    padding: 0px 80px;
+    gap: 0px;
+
+
+
+}
+
+.logo2 img {
+    width: 170px;
+    height: 60px;
+    margin-bottom: 10px;
+}
+
+
+.social-icons2 {
+    display: flex;
+    margin-top: 30px;
+    gap: 4px;
+    padding-right: 40px;
+    margin-right: 120px;
+    margin-left: 78px;
+}
+
+.social-icons2 a {
+    display: block;
+    line-height: 0;
+
+
+}
+
+.social-icons2 img {
+    margin-right: 10px;
+    height: 16px;
+    width: auto;
+    display: block;
+    filter: brightness(0) invert(1);
+    transition: opacity 0.3s;
+
+}
+
+.social-icons a:hover img {
+    opacity: 0.8;
+}
+
+/* Links section */
+.footer-links-wrapper {
+    display: flex;
+    gap: 190px;
+    flex-wrap: wrap;
+}
+
+.footer-column {
+    min-width: 160px;
+}
+
+.footer-column h3 {
+    color: white;
+    font-size: 1.25rem;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+
+}
+
+.footer-column li {
+    margin-bottom: 12px;
+    gap: 60px;
+}
+
+.footer-column a {
+    color: #cbd5e1;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.footer-column a:hover {
+    color: #93c5fd;
+}
+
+.contact-column li {
+    line-height: 1.7;
+}
+
+/* Bottom bar */
+.footer-bottom {
+    margin-top: 50px;
+    padding-top: 30px;
+    border-top: 1px solid #334155;
+    text-align: center;
+    font-size: 0.95rem;
+    color: #94a3b8;
+}
+
+/* ================= MOBILE RESPONSIVE ================= */
+
+/* Tablets (max-width: 1024px) */
+@media (max-width: 1024px) {
+    .top-header {
+        padding: 6px 40px;
+    }
+
+    .contact-info span {
+        margin-left: 20px;
+    }
+
+    .social-icons {
+        padding-right: 20px;
+    }
+
+    .main-nav {
+        padding: 20px 40px;
+    }
+
+    .nav-menu {
+        gap: 25px;
+    }
+
+    .hero {
+        min-height: 650px;
+        padding-left: 5%;
+    }
+
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .container {
+        padding: 50px 30px;
+    }
+
+    .intro h2 {
+        font-size: 1.8rem;
+    }
+
+    .habits-grid,
+    .wellness-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .habits-text h2,
+    .wellness-text h2 {
+        font-size: 1.75rem;
+    }
+
+    .calculator-container {
+        gap: 30px;
+    }
+
+    .about-section {
+        padding: 60px 30px;
+    }
+
+    .about-flex {
+        gap: 40px;
+    }
+
+    .footer-container {
+        gap: 40px;
+    }
+
+    .footer-links-wrapper {
+        gap: 50px;
+    }
+}
+
+/* Mobile Devices (max-width: 768px) */
+@media (max-width: 768px) {
+
+    /* Top Bar */
+    .top-bar {
+        position: static; /* Changed from fixed */
+        height: auto;
+        padding: 8px 0;
+    }
+
+    .top-bar-container {
+        flex-direction: column;
+        gap: 8px;
+        padding: 8px 15px;
+    }
+
+    .top-icons {
+        gap: 10px;
+    }
+
+    .top-icons a {
+        font-size: 12px;
+    }
+
+    /* Top Header Mobile */
+    .top-header {
+        position: static; /* Changed from fixed */
+        padding: 8px 20px;
+        flex-direction: column;
+        gap: 8px;
+        font-size: 11px;
+    }
+
+    .contact-info {
+        text-align: center;
+        width: 100%;
+    }
+
+    .contact-info span {
+        margin-left: 0;
+        text-align: center;
+        display: block;
+    }
+
+    .social-icons {
+        padding-right: 0;
+        justify-content: center;
+    }
+
+    .social-icons img {
+        height: 14px;
+        margin-right: 8px;
+    }
+
+    /* Navigation Mobile */
+    .main-nav {
+        position: static; /* Changed from fixed */
+        top: auto; /* Reset top positioning */
+        padding: 15px 20px;
+        height: auto;
+        flex-wrap: wrap;
+    }
+
+    .logo {
+        padding: 10px 5px;
+    }
+
+    .logo img {
+        width: 100px;
+        height: 100px;
+    }
+
+    /* Mobile Menu Toggle */
+    .nav-toggle {
+        display: block;
+        color: #333;
+        order: 2;
+    }
+
+    .nav-menu {
+        flex-direction: column;
+        gap: 0;
+        width: 100%;
+        order: 3;
+        margin-top: 15px;
+        padding: 15px 0;
+        border-top: 1px solid #eee;
+    }
+
+    .nav-links {
+        position: fixed;
+        top: 110px;
+        left: -100%;
+        width: 100%;
+        height: calc(100% - 110px);
+        background: #fff;
+        flex-direction: column;
+        gap: 30px;
+        padding-top: 30px;
+        transition: left 0.3s ease;
+        z-index: 1400;
+    }
+
+    .nav-links.active {
+        left: 0;
+    }
+
+    .nav-item {
+        width: 100%;
+        text-align: center;
+
+
+    }
+
+    .nav-item a {
+        font-size: 15px;
+        display: block;
+        padding: 10px;
+    }
+
+    .nav-right {
+        gap: 15px;
+    }
+
+    .contact-btn {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+
+    .search-btn img {
+        width: 20px;
+        height: 20px;
+    }
+
+    /* Hero Section Mobile */
+    .hero {
+        padding-left: 5%;
+        min-height: 450px;
+        height: auto;
+        padding: 60px 20px;
+        margin-top: 0; /* Ensure no margin since nav is not fixed */
+    }
+
+    .hero.about-hero {
+        height: 50vh;
+        min-height: 400px;
+        padding: 0 15px;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .breadcrumb {
+        font-size: 0.8rem;
+    }
+
+    /* Content Mobile */
+    .container {
+        padding: 40px 20px;
+    }
+
+    .intro {
+        margin-bottom: 40px;
+    }
+
+    .intro h2 {
+        font-size: 1.6rem;
+    }
+
+    .intro p {
+        font-size: 0.95rem;
+    }
+
+    /* Habits Section */
+    .habits-grid {
+        margin-bottom: 60px;
+    }
+
+    .habits-text h2,
+    .wellness-text h2 {
+        font-size: 1.5rem;
+        margin-bottom: 20px;
+    }
+
+    .habits-text strong {
+        font-size: 1rem;
+    }
+
+    .habits-text p {
+        font-size: 0.9rem;
+    }
+
+    .habits-images img {
+        height: 200px;
+    }
+
+    /* About Section Mobile */
+    .about-section {
+        padding: 50px 20px;
+    }
+
+    .about-flex {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .about-image img {
+        max-width: 300px;
+    }
+
+    .about-text {
+        text-align: center;
+    }
+
+    .about-text h2 {
+        font-size: 26px;
+    }
+
+    .about-text p {
+        font-size: 15px;
+    }
+
+    /* BMI Calculator Mobile */
+    .bmi-calculator {
+        padding: 25px 20px;
+        margin-top: 60px;
+    }
+
+    .bmi-calculator h2 {
+        font-size: 1.5rem;
+    }
+
+    .bmi-description {
+        font-size: 0.9rem;
+    }
+
+    .calculator-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .calculator-form {
+        gap: 15px;
+    }
+
+    .input-group label {
+        font-size: 0.9rem;
+    }
+
+    .input-group input {
+        padding: 10px 14px;
+        font-size: 0.95rem;
+    }
+
+    .calculate-button {
+        padding: 12px 24px;
+        font-size: 1rem;
+    }
+
+    .bmi-value {
+        font-size: 2.5rem;
+    }
+
+    .bmi-category {
+        font-size: 1.1rem;
+    }
+
+    .bmi-interpretation {
+        font-size: 0.9rem;
+    }
+
+    /* Footer Mobile */
+    .site-footer {
+        padding: 40px 20px 20px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        gap: 30px;
+        padding: 0 20px;
+    }
+
+    .footer-brand {
+        text-align: center;
+    }
+
+    .footer-brand .span {
+        margin: 0 auto;
+        padding: 0 20px;
+    }
+
+    .logo2 {
+        padding: 0;
+        justify-content: center;
+    }
+
+    .logo2 img {
+        width: 140px;
+    }
+
+    .social-icons2 {
+        justify-content: center;
+        margin-left: 0;
+        margin-right: 0;
+        padding-right: 0;
+    }
+
+    .footer-links-wrapper {
+        flex-direction: column;
+        gap: 30px;
+        width: 100%;
+    }
+
+    .footer-column {
+        text-align: center;
+    }
+
+    .footer-column h3 {
+        font-size: 16px;
+        margin-bottom: 15px;
+    }
+
+    .footer-column li {
+        font-size: 0.9rem;
+    }
+
+    .footer-bottom {
+        margin-top: 30px;
+        padding-top: 20px;
+        font-size: 13px;
+    }
+}
+
+/* Small Mobile Devices (max-width: 480px) */
+@media (max-width: 480px) {
+
+    /* Top Bar */
+    .top-bar-container {
+        padding: 6px 10px;
+    }
+
+    .top-icons a {
+        font-size: 11px;
+    }
+
+    /* Top Header */
+    .top-header {
+        font-size: 10px;
+        padding: 6px 15px;
+    }
+
+    .social-icons img {
+        height: 14px;
+        margin-right: 5px;
+    }
+
+    /* Navigation */
+    .logo img {
+        width: 80px;
+        height: 80px;
+    }
+
+    .nav-item a {
+        font-size: 14px;
+    }
+
+    .contact-btn {
+        padding: 6px 12px;
+        font-size: 13px;
+    }
+
+    .search-btn img {
+        width: 20px;
+        height: 20px;
+    }
+
+    /* Hero */
+    .hero {
+        min-height: 400px;
+        padding: 40px 15px;
+    }
+
+    .hero.about-hero {
+        min-height: 350px;
+    }
+
+    .hero h1 {
+        font-size: 1.75rem;
+    }
+
+    .breadcrumb {
+        font-size: 0.75rem;
+    }
+
+    /* Content */
+    .container {
+        padding: 30px 15px;
+    }
+
+    .intro {
+        margin-bottom: 30px;
+    }
+
+    .intro h2 {
+        font-size: 1.4rem;
+    }
+
+    .intro p {
+        font-size: 0.9rem;
+    }
+
+    /* Sections */
+    .habits-grid {
+        margin-bottom: 50px;
+        gap: 25px;
+    }
+
+    .habits-text h2,
+    .wellness-text h2 {
+        font-size: 1.3rem;
+    }
+
+    .habits-text strong {
+        font-size: 0.95rem;
+    }
+
+    .habits-text p {
+        font-size: 0.85rem;
+    }
+
+    .habits-images img {
+        height: 180px;
+        margin-bottom: 15px;
+    }
+
+    /* About Section */
+    .about-section {
+        padding: 40px 15px;
+    }
+
+    .about-image img {
+        max-width: 250px;
+    }
+
+    .about-text h2 {
+        font-size: 22px;
+    }
+
+    .about-text p {
+        font-size: 14px;
+    }
+
+    /* BMI Calculator */
+    .bmi-calculator {
+        padding: 20px 15px;
+        margin-top: 50px;
+    }
+
+    .bmi-calculator h2 {
+        font-size: 1.3rem;
+    }
+
+    .bmi-description {
+        font-size: 0.85rem;
+    }
+
+    .input-group input {
+        padding: 10px 12px;
+        font-size: 0.9rem;
+    }
+
+    .calculate-button {
+        padding: 10px 20px;
+        font-size: 0.95rem;
+    }
+
+    .bmi-value {
+        font-size: 2rem;
+    }
+
+    .bmi-category {
+        font-size: 1rem;
+    }
+
+    .bmi-interpretation {
+        font-size: 0.85rem;
+    }
+
+    /* Footer */
+    .site-footer {
+        padding: 30px 15px 15px;
+    }
+
+    .footer-container {
+        gap: 25px;
+        padding: 0 15px;
+    }
+
+    .logo2 img {
+        width: 120px;
+    }
+
+    .social-icons2 img {
+        width: 14px;
+    }
+
+    .footer-column h3 {
+        font-size: 15px;
+        margin-bottom: 12px;
+    }
+
+    .footer-column li {
+        margin-bottom: 10px;
+        font-size: 14px;
+    }
+
+    .footer-bottom {
+        font-size: 0.8rem;
+        margin-top: 25px;
+        padding-top: 15px;
+    }
+}
+
+/* Very Small Mobile Devices (max-width: 360px) */
+@media (max-width: 360px) {
+    .hero h1 {
+        font-size: 1.5rem;
+    }
+
+    .logo img {
+        width: 70px;
+        height: 70px;
+    }
+
+    .intro h2 {
+        font-size: 1.2rem;
+    }
+
+    .habits-text h2,
+    .wellness-text h2 {
+        font-size: 1.1rem;
+    }
+
+    .logo {
+    padding: 0;
+}
+}
